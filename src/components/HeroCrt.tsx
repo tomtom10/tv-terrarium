@@ -5,6 +5,7 @@ import { PRODUCTS, TerrariumProduct } from "@/data/products";
 import { sound } from "@/utils/audio";
 import { useCart } from "@/context/CartContext";
 import { TerrariumScene, sceneVariantFor } from "./TerrariumScene";
+import { Terrarium3DViewer } from "./Terrarium3DViewer";
 import {
   Volume2,
   VolumeX,
@@ -85,6 +86,9 @@ export function HeroCrt() {
           rainforest biospheres. Handcrafted, climate-packed, and shipped directly to your door.
         </p>
       </div>
+
+      {/* Interactive 3D model: hold and drag to rotate */}
+      <Terrarium3DViewer />
 
       {/* THE BIG TV HERO DISPLAY */}
       <div className="relative max-w-6xl mx-auto">
