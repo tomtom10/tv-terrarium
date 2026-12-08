@@ -47,7 +47,7 @@ export default function Home() {
         {/* Slide-out Cart Drawer */}
         <CartDrawer />
 
-        {/* Direct Climate-Safe Shipping Checkout Modal */}
+        {/* Order-by-email window (online checkout is off for now) */}
         <CheckoutModal />
       </div>
     </CartProvider>
