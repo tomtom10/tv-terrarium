@@ -85,7 +85,7 @@ export function CareGuide() {
             <span>Includes printed retro 1970s TV Owner&#39;s Care Manual with every shipment.</span>
           </div>
           <span className="text-emerald-400 font-bold">
-            Live Support: broadcast@tvterrarium.com
+            Live Support: support@tvterrarium.com
           </span>
         </div>
       </div>

@@ -258,7 +258,7 @@ export function CartDrawer() {
                 onClick={handleProceedCheckout}
                 className="w-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-sm py-3 rounded-xl flex items-center justify-center gap-2 transition-all shadow-[0_0_20px_rgba(34,197,94,0.4)] cursor-pointer"
               >
-                <span>Proceed to Checkout</span>
+                <span>Request to Order</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
 

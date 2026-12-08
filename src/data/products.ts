@@ -289,6 +289,6 @@ export const FAQS = [
   {
     question: "Can I customize the channel plate or casing?",
     answer:
-      "Yes! You can choose custom wood finishes or add our Custom Engraved Brass Channel Plaque at checkout to personalize the channel number and name (popular for anniversary gifts, housewarmings, or birthdays).",
+      "Yes! You can choose custom wood finishes or add our Custom Engraved Brass Channel Plaque when you order to personalize the channel number and name (popular for anniversary gifts, housewarmings, or birthdays).",
   },
 ];
