@@ -74,7 +74,7 @@ function frame(){
   const moon=seg(p,0,.75),tree=seg(p,.2,.8),fr=seg(p,.35,.85),tx_=seg(p,.55,1);
   L.bg.style.transform=`${d(.6)} scale(${1.12-.06*seg(p,0,1)})`;
   L.moon.style.transform=`${d(1.4)} translateY(${(1-moon)*38}%) scale(${.86+.14*moon})`;
-  L.moon.style.opacity=.35+.65*moon;
+  L.moon.style.opacity=moon;
   L.tree.style.transform=`${d(3)} translateX(${-(1-tree)*45}%) scale(${1.08-.04*tree})`;
   L.frame.style.transform=`${d(.3)} scale(${1.08-.08*fr})`;
   L.frame.style.opacity=fr;
